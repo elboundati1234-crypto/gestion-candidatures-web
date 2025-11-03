@@ -1,0 +1,1 @@
+<img  src="{{ asset('css/image/logo1.png') }}" width="200">
